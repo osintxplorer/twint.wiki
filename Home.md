@@ -1,4 +1,7 @@
 # Elasticsearch How-To
+
+![dashboard](https://i.imgur.com/BEbtdo5.png)
+
 ### Zero Point
 First of all you have to download two main tools:
 - [Elasticsearch](https://www.elastic.co/downloads/elasticsearch);
@@ -75,11 +78,13 @@ You should see something like this:
 
 ![likes](https://i.imgur.com/xkZrxvu.png)
 
-
 ### Dashboard setup
 Pretty easy:
 - select `Dashboard` tab;
 - create new one;
 - add previously created visualizations.
+
+### Filter out for a specific user
+As you can see in the image, on the top there is a search bar where type `username:handle` for the user `@handle`.
 
 Now you have a basic setup. More is about to come.
