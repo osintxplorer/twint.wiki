@@ -1,0 +1,46 @@
+## Options
+Command|Usage
+-------|-----------
+`-u`|The user's Tweets you want to scrape.
+`-s`|Search for Tweets containing this word or phrase.
+`-g`|Retrieve tweets by geolocation. Format of the argument is lat,lon,range(km or mi).
+`-o`|Save output to a file.
+`-es`|Output to Elasticsearch
+`--year`|Filter Tweets before the specified year. 
+`--fruit`|Display Tweets with "low-hanging-fruit".
+`--tweets`|Display Tweets only.
+`--verified`|Display Tweets only from verified users (Use with `-s`).
+`--users`|Display users only (Use with `-s`).
+`--csv`|Write as a .csv file.
+`--json`|Write as a .json file.
+`--hashtags`|Extract hashtags.
+`--userid`|Search from Twitter user's ID.
+`--limit`|Number of Tweets to pull (Increments of 20).
+`--count`|Display number Tweets scraped at the end of session.
+`--stats`|Show number of replies, retweets, and likes.
+`--database`|Store Tweets in a SQLite database
+`-l`|Serch for Tweets in a specific language (See [language codes](https://github.com/haccer/tweep/wiki/Langauge-codes))
+
+## Low-Hanging Fruit
+The `--fruit` feature will display Tweets that *might* contain sensitive info such as:
+- Profiles from leaked databases (Myspace or LastFM)
+- Email addresses
+- Phone numbers
+- Keybase.io profiles
+
+## Basic Examples and Combos.
+A few simple examples to help you understand the basics:
+
+- `python3 tweep.py -u username` - Scrape all the Tweets from *user*'s timeline.
+- `python3 tweep.py -u username -s pineapple` - Scrape all Tweets from the *user*'s timeline containing _pineapple_.
+- `python3 tweep.py -s pineapple` - Collect every Tweet containing *pineapple* from everyone's Tweets.
+- `python3 tweep.py -u username --year 2014` - Collect Tweets that were tweeted **before** 2014.
+- `python3 tweep.py -u username --since 2015-12-20` - Collect Tweets that were tweeted since 2015-12-20.
+- `python3 tweep.py -u username -o file.txt` - Scrape Tweets and save to file.txt.
+- `python3 tweep.py -u username -o file.csv --csv` - Scrape Tweets and save as a csv file.
+- `python3 tweep.py -u username --fruit` - Show Tweets with low-hanging fruit.
+- `python3 tweep.py -s "Donald Trump" --verified --users` - List verified users that Tweet about Donald Trump.
+- `python3 tweep.py -g="48.880048,2.385939,1km" -o file.csv --csv` - Scrape Tweets from a radius of 1km around a place in Paris and export them to a csv file.
+- `python3 tweep.py -u username -es localhost:9200` - Output Tweets to Elasticsearch
+- `python3 tweep.py -u username -o file.json --json` - Scrape Tweets and save as a json file.
+- `python3 tweep.py -u username --database tweets.db` - Save Tweets to a SQLite database.
