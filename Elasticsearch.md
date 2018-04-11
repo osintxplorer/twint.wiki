@@ -30,7 +30,7 @@ If you are not getting these outputs I suggest you to dig in the corresponding d
 
 Now that everything is up and running:
 
-1. Index some data: `python3.6 tweep.py --elasticsearch localhost:9200 -u user --database tweep.db` (the `--database` arg is optional, `--elasticsearch` is mandatory and its value is for default settings, as in our case;
+1. Index some data: `python3.6 twint.py --elasticsearch localhost:9200 -u user --database twint.db` (the `--database` arg is optional, `--elasticsearch` is mandatory and its value is for default settings, as in our case;
 
 2. Now we can create the index (that I already created): open your browser and go to `http://localhost:5601` (again, this is a default value), `Dev Tools` tab, copy&paste `index.json` and than click the green arrow. Expected output is 
 
@@ -38,13 +38,13 @@ Now that everything is up and running:
 {
   "acknowledged": true,
   "shards_acknowledged": true,
-  "index": "tweep"
+  "index": "twint"
 }
 ```
 
-3. Go to `Management` tab, `Index Patterns`, `Create Index Pattern`, `Index Pattern: tweep` and choose `datestamp` as time field;
+3. Go to `Management` tab, `Index Patterns`, `Create Index Pattern`, `Index Pattern: twint` and choose `datestamp` as time field;
 
-4. Go to the `Discover` tab, choose `tweep` and you should see something like this:
+4. Go to the `Discover` tab, choose `twint` and you should see something like this:
 
 ![1](https://i.imgur.com/Ut9173J.png)
 
@@ -58,7 +58,7 @@ Here is a histogram based on daily activity:
 How to:
 - `Visulize` tab and than the blue `+` symbol;
 - `Vertical bar`;
-- select `tweep`;
+- select `twint`;
 - `X-Axis`, Aggregation: Terms, Field: hour, Order By: Term, Order: Ascending, Size: 24;
 - click on `Add sub-buckets`, Split Series, Sub Aggregation: Terms, Field: username, Order By: Count, Order: Discending (or Ascending, depends on your needs), Size: 5 (for Top 5 or "worsts" 5);
 - click on the blue arrow.
