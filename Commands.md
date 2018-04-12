@@ -20,6 +20,8 @@ Command|Usage
 `--stats`|Show number of replies, retweets, and likes.
 `--database`|Store Tweets in a SQLite database
 `-l`|Serch for Tweets in a specific language (See [language codes](https://github.com/haccer/twint/wiki/Langauge-codes))
+`--since`|Filter Tweets sent since date (Example: 2017-12-27).
+`--until`|Filter Tweets sent until date (Example: 2017-12-27).
 
 ## Low-Hanging Fruit
 The `--fruit` feature will display Tweets that *might* contain sensitive info such as:
