@@ -7,7 +7,8 @@ Under `Graph` directory there is the source code of the `Twint OSINT Explorer`, 
 ## Initial Setup
 First of all you have to run a couple of commands:
 1. `npm install`;
-2. `npm rebuild`;
+2. Now you should install `sqlite3` package, running `npm install sqlite3` does not work all the times so I compiled it and uploaded in `graph/sqlite3` so you don't have to get into troubles, everything you need to do is just to copy `sqlite3` in `node_modules` dir;
+3. To start `Twint OSINT Explorer` just run `npm start .` 
 
 ## Descrption
 On the left side there are: 
