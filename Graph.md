@@ -35,8 +35,8 @@ How to:
 
 **Attention here**: using * in condition might require a lot of time, I did the best to speed up, good luck.
 
-### Run
+## Run
 If you don't build you can run `npm start .` and if you want to build you can run `npm run build` (you might change configs in `package.json` to build for your own system and arch).
 
-### Dev
+## Dev
 This feature and this Wiki is highly under development. The code and features might not be completed but everything works as expected and tested.
