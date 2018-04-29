@@ -26,7 +26,7 @@ How to:
 1. `Database file`: the name file of the database (e.g.: twint.db);
 2. `Graph file`: **useless** (now as now);
 3. Select the table: `Users`, `Followers` or `Following`;
-4. `Condition` the value that you want to graph, in case of the Users table this will graph that specific user (you can use * to graph every user that you scraped, this might slow down), the same for Followers and Following tables... given a specific condition it will load users with that name (in case of users table), followers of that user (in case of followers table) and so following users (in case of following tables);
+4. `Condition` the value that you want to graph, in case of the Users table this will graph that specific user (you can use * to graph every user that you scraped, this might slow down), the same for Followers and Following tables... given a specific condition it will load users with that name (in case of users table), users that have the "condition-user" as follower (in case of followers table) and the same for following table;
 5. `Load Settings`: this will prepare the connection between users, does not plot;
 6. `Load Graph`: plots;
 7. You can use `Raw Query` to execute raw queries (e.g.: `select column from table where.....`).
