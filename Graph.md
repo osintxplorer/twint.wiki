@@ -1,5 +1,7 @@
 # Graph Visualization How-To
 
+![graph](https://i.imgur.com/EEJqB8n.png)
+
 Under `Graph` directory there is the source code of the `Twint OSINT Explorer`, the compiled version will be provided.
 
 ## Initial Setup
