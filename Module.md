@@ -35,6 +35,7 @@ Database (str)
 To (str)
 All (str)
 Debug (bool)
+Format (str)
 ```
 
 ## Example
@@ -49,5 +50,32 @@ c.Username = "now"
 c.Search = "Fruit"
 
 # Start search
+twint.Search(c)
+```
+
+# Custom Formating
+
+You can have Twint output with your own custom format.
+
+## Custom formatting options
+- {id}
+- {date}
+- {time}
+- {username}
+- {timezone}
+- {tweet}
+- {hashtags}
+- {replies}
+- {retweets}
+- {likes}
+
+## Example
+```python
+import twint
+
+c = twint.Config()
+c.Search = "bitcoin"
+c.Format = "Tweet id: {id} | Username: {username}"
+
 twint.Search(c)
 ```
