@@ -2,7 +2,13 @@
 
 Under `Graph` directory there is the source code of the `Twint OSINT Explorer`, the compiled version will be provided.
 
-On the hand side there are: 
+## Initial Setup
+First of all you have to run a couple of commands:
+1. `npm install`;
+2. `npm rebuild`;
+
+## Descrption
+On the left side there are: 
 
 ### Home
 Does nothing (now as now).
