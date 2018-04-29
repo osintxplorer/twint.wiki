@@ -2,8 +2,8 @@
 
 ## Functions
 
-- `twint.Search` - Fetch Tweets using the search filters (Normal)
-- `twint.Followers` - Fetch a Twitter user's followers
+- `twint.Search` - Fetch Tweets using the search filters (Normal).
+- `twint.Followers` - Fetch a Twitter user's followers.
 - `twint.Following` - Fetch who follows a Twitter user.
 - `twint.Favorites` - Fetch Tweets a Twitter user has liked.
 
