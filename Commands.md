@@ -1,11 +1,15 @@
 ## Options
 Command|Usage
 -------|-----------
-`-u`|The user's Tweets you want to scrape.
-`-s`|Search for Tweets containing this word or phrase.
-`-g`|Retrieve tweets by geolocation. Format of the argument is lat,lon,range(km or mi).
-`-o`|Save output to a file.
-`-es`|Output to Elasticsearch
+`-u`, `--username`|The user's Tweets you want to scrape.
+`-s`, `--search`|Search for Tweets containing this word or phrase.
+`-g`, `--geo`|Retrieve tweets by geolocation. Format of the argument is lat,lon,range(km or mi).
+`--location`|Show user's location (Experimental).
+`--near`|Near a specified city.
+`-o`, `--output`|Save output to a file.
+`-l` ,`--lang`|Search for Tweets in a specific language (See [language codes](https://github.com/haccer/twint/wiki/Langauge-codes))
+`-es`, `--elasticsearch`|Output to Elasticsearch
+`-t`, `--timedelta`|Time interval for every request
 `--year`|Filter Tweets before the specified year. 
 `--fruit`|Display Tweets with "low-hanging-fruit".
 `--tweets`|Display Tweets only.
@@ -19,7 +23,6 @@ Command|Usage
 `--count`|Display number Tweets scraped at the end of session.
 `--stats`|Show number of replies, retweets, and likes.
 `--database`|Store Tweets in a SQLite database
-`-l`|Serch for Tweets in a specific language (See [language codes](https://github.com/haccer/twint/wiki/Langauge-codes))
 `--since`|Filter Tweets sent since date (Example: 2017-12-27).
 `--until`|Filter Tweets sent until date (Example: 2017-12-27).
 
