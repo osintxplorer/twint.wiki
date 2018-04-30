@@ -1,5 +1,8 @@
 # Twint Module
 
+## Install
+- `pip3 install twint`
+
 ## Functions
 
 - `twint.Search` - Fetch Tweets using the search filters (Normal).
