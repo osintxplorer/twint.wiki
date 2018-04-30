@@ -61,6 +61,7 @@ You can have Twint output with your own custom format.
 - {id}
 - {date}
 - {time}
+- {user_id}
 - {username}
 - {timezone}
 - {tweet}
