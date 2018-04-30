@@ -81,7 +81,9 @@ You can have Twint output with your own custom format.
 import twint
 
 c = twint.Config()
+# equivalent to `-s` bitcoin
 c.Search = "bitcoin"
+# Custom output format
 c.Format = "Tweet id: {id} | Username: {username}"
 
 twint.Search(c)
