@@ -6,7 +6,8 @@ Under `Graph` directory there is the source code of the `Twint OSINT Explorer`, 
 
 ## Install
 #### Dependencies
-`libsqlite3-dev libxss1 libx11-xcb-dev libxtst-dev libgconf-2-4 libnss3 libasound-dev`
+- NodeJS
+- `libsqlite3-dev libxss1 libx11-xcb-dev libxtst-dev libgconf-2-4 libnss3 libasound-dev`
 
 ### Debian/Ubuntu Based Systems
 ```
@@ -15,11 +16,9 @@ chmod +x install.sh
 ```
 
 ### Docker
-In this directory run:
 ```
-docker build .
 xhost local:root
-docker run --name twint -v /tmp/.X11-unix:/tmp/.X11-unix -v $(PWD)/data:/data/data -e DISPLAY=unix$DISPLAY --rm <image>
+docker run --name twint -v /tmp/.X11-unix:/tmp/.X11-unix -v $(PWD)/data:/data/data -e DISPLAY=unix$DISPLAY --rm c0dy/twint-explorer
 ```
 
 ### Other
