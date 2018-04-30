@@ -14,6 +14,8 @@ Username (str)
 User_id (str)
 Search (str)
 Geo (str)
+Location (bool)
+Near (str)
 Lang (str)
 Output (str)
 Elasticsearch (str)
@@ -66,6 +68,7 @@ You can have Twint output with your own custom format.
 - {timezone}
 - {tweet}
 - {hashtags}
+- {location}
 - {replies}
 - {retweets}
 - {likes}
