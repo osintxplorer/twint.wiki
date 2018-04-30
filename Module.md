@@ -75,6 +75,7 @@ You can have Twint output with your own custom format.
 - {replies}
 - {retweets}
 - {likes}
+- {link}
 
 ## Example
 ```python
