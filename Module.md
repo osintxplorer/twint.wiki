@@ -29,6 +29,7 @@ Until (str)
 Fruit (bool)
 Verified (bool)
 Store_csv (bool)
+Custom_csv (list)
 Store_json (bool)
 Show_hashtags (bool)
 Tweets_only (bool)
@@ -77,7 +78,7 @@ You can have Twint output with your own custom format.
 - {likes}
 - {link}
 
-## Example
+### Example
 ```python
 import twint
 
@@ -88,4 +89,34 @@ c.Search = "bitcoin"
 c.Format = "Tweet id: {id} | Username: {username}"
 
 twint.Search(c)
+```
+
+## Custom CSV Formatting
+
+The following should be used as fieldnames in a list:
+- id
+- date
+- time
+- timezone
+- user_id
+- username
+- tweet
+- replies
+- retweets
+- likes
+- hashtags
+- link
+
+### Example
+```python
+#!/usr/bin/python3
+import twint
+
+c = twint.Config()
+
+c.Username = "twitter"
+c.Store_csv = True
+# CSV Fieldnames
+c.Custom_csv = ["id", "user_id", "username", "tweet"]
+c.Output = "twitter.csv"
 ```
