@@ -25,7 +25,7 @@ docker run --name twint -v /tmp/.X11-unix:/tmp/.X11-unix -v $(PWD)/data:/data/da
 Steps:
 1. `Install node-sqlite3` - I recommend building this from source by doing the following:
 ```
-git clone git clone https://github.com/mapbox/node-sqlite3.git
+git clone https://github.com/mapbox/node-sqlite3.git
 cd node-sqlite3
 npm install --build-from-source
 ```
