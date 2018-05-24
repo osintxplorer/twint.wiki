@@ -66,3 +66,16 @@ If you don't build you can run `npm start .` and if you want to build you can ru
 
 ## Dev
 This feature and this Wiki is highly under development. The code and features might not be completed but everything works as expected and tested.
+
+# Graph with a Kibana plugin
+[This](https://github.com/dlumbrer/kbn_network) is the plugin that you will need. I suggest you to read the corresponding User Guide for a complete How-To-Setup.
+
+Basically what you'll have to do is:
+1. Download the correct version of the plugin (it depends on which version of Kibana you are running);
+2. Add the `index-follow.json` index as described in the Elasticsearch setup;
+3. Scrape followers and/or following with `--followers` and `--following` args;
+4. Add a new visualization (under `Other` category you will see `Network`).
+
+We added a new field `essid` (ElasticSearch Session ID) to let you organize and load only what you want to visualize. For example, let's say that you are interested about the followers of a specific group of users, you could create a specific `essid` for that group and filter out (with the Search bar) that specific group and followers from all your global scraped users (assuming that you are not interested about the connections between groups).
+
+If you are interested about the connections between groups you can (for example) "sum" restrictions, in the Search bar type `essid:session1 OR essid:session2` to visualize both users of the session1 and session2 (you can also use `AND` logic operator and/or others based on your needs)
