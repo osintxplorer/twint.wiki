@@ -25,6 +25,15 @@ Command|Usage
 `--database`|Store Tweets in a SQLite database
 `--since`|Filter Tweets sent since date (Example: 2017-12-27).
 `--until`|Filter Tweets sent until date (Example: 2017-12-27).
+`--proxy-type`|The type of the proxy: Socks5, HTTP, etc.
+`--proxy-host`|The proxy hostname or IP.
+`--proxy-port`|The port of the proxy server.
+`--essid`|Elasticsearch Session ID, use this to differentiate scraping sessions.
+`--userlist`|Userlist from list or file.
+
+If you would like to use Tor proxy, just type `--proxy-host tor` instead of `--proxy-host localhost --proxy-type socks5 --proxy-port 9050`.
+
+`--userlist` arg will override `--username` arg.
 
 ## Low-Hanging Fruit
 The `--fruit` feature will display Tweets that *might* contain sensitive info such as:
