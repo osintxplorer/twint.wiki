@@ -5,10 +5,10 @@
 
 ## Functions
 
-- `twint.Search()` - Fetch Tweets using the search filters (Normal).
-- `twint.Followers()` - Fetch a Twitter user's followers.
-- `twint.Following()` - Fetch who follows a Twitter user.
-- `twint.Favorites()` - Fetch Tweets a Twitter user has liked.
+- `twint.run.Search()` - Fetch Tweets using the search filters (Normal).
+- `twint.run.Followers()` - Fetch a Twitter user's followers.
+- `twint.run.Following()` - Fetch who follows a Twitter user.
+- `twint.run.Favorites()` - Fetch Tweets a Twitter user has liked.
 
 ## Configuring Options
 
@@ -29,7 +29,7 @@ Until         (string)
 Fruit         (bool)
 Verified      (bool)
 Store_csv     (bool)
-Custom_csv    ([]list)
+Custom    ([]list)
 Store_json    (bool)
 Show_hashtags (bool)
 Tweets_only   (bool)
@@ -56,7 +56,7 @@ c.Username = "now"
 c.Search = "Fruit"
 
 # Start search
-twint.Search(c)
+twint.run.Search(c)
 ```
 
 # Custom Formating
@@ -117,6 +117,6 @@ c = twint.Config()
 c.Username = "twitter"
 c.Store_csv = True
 # CSV Fieldnames
-c.Custom_csv = ["id", "user_id", "username", "tweet"]
+c.Custom = ["id", "user_id", "username", "tweet"]
 c.Output = "twitter.csv"
 ```
