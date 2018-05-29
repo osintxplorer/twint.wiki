@@ -3,45 +3,48 @@
 ## Install
 - `pip3 install twint`
 
-## Functions
+## Main Functions
 
 - `twint.run.Search()` - Fetch Tweets using the search filters (Normal).
 - `twint.run.Followers()` - Fetch a Twitter user's followers.
 - `twint.run.Following()` - Fetch who follows a Twitter user.
 - `twint.run.Favorites()` - Fetch Tweets a Twitter user has liked.
+- `twint.run.Profile()` - Fetch Tweets from a user's profile (Includes retweets).
 
 ## Configuring Options
 
-```go
-Username      (string)
-User_id       (string)
-Search        (string)
-Geo           (string)
-Location      (bool)
-Near          (string)
-Lang          (string)
-Output        (string)
-Elasticsearch (string)
-Timedelta     (int)
-Year          (string)
-Since         (string)
-Until         (string)
-Fruit         (bool)
-Verified      (bool)
-Store_csv     (bool)
-Custom    ([]list)
-Store_json    (bool)
-Show_hashtags (bool)
-Tweets_only   (bool)
-Users_only    (bool)
-Limit         (int)
-Count         (bool)
-Stats         (bool)
-Database      (string)
-To            (string)
-All           (string)
-Debug         (bool)
-Format        (string)
+```
+Variable       Type
+---------------------
+Username      (string) - Twitter user's username
+User_id       (string) - Twitter user's user_id
+Search        (string) - Search terms
+Geo           (string) - Geo coordinates (lat,lon,km/mi.)
+Location      (bool)   - Set to True to attempt to grab a Twitter user's location (slow).
+Near          (string) - Near a certain City (Example: london)
+Lang          (string) - Compatible language codes: https://github.com/haccer/twint/wiki/Langauge-codes
+Output        (string) - Name of the output file.
+Elasticsearch (string) - Elasticsearch instance
+Timedelta     (int)    - Time interval for every request (days)
+Year          (string) - Filter Tweets before the specified year.
+Since         (string) - Filter Tweets sent since date (Example: 2017-12-27).
+Until         (string) - Filter Tweets sent until date (Example: 2017-12-27).
+Fruit         (bool)   - Set to True to show Tweets that _might_ contain emails, phone numbers, etc.
+Verified      (bool)   - Set to True to only show Tweets by _verified_ users
+Store_csv     (bool)   - Set to True to write as a csv file.
+Store_json    (bool)   - Set to True to write as a json file.
+Show_hashtags (bool)   - Set to True to show hashtags in the terminal output.
+Limit         (int)    - Number of Tweets to pull (Increments of 20).
+Count         (bool)   - Count the total number of Tweets fetched.
+Stats         (bool)   - Set to True to show Tweet stats in the terminal output.
+Database      (string) - Store Tweets in a sqlite3 database. Set this to the DB. (Example: twitter.db)
+To            (string) - Display Tweets tweeted _to_ the specified user.
+All           (string) - Display all Tweets associated with the mentioned user.
+Format        (string) - Custom terminal output formatting
+Custom        ([]list) - Custom csv/json formatting
+Essid         (string) - Elasticsearch session ID
+User_full     (bool)   - Set to True to display full user information. By default, only usernames are shown.
+Profile_full  (bool)   - Set to True to use a slow, but effective method to enumerate a user's Timeline
 ```
 
 ## Example
@@ -64,6 +67,9 @@ twint.run.Search(c)
 You can have Twint output with your own custom format.
 
 ## Custom formatting options
+
+### With Search, Profile, Favorites:
+```
 - {id}
 - {date}
 - {time}
@@ -77,9 +83,34 @@ You can have Twint output with your own custom format.
 - {retweets}
 - {likes}
 - {link}
+- {is_retweet}
+- {user_rt}
+- {mentions}
+```
 
-### Example
+### With Followers, Following:
+```
+- {id}
+- {name}
+- {username}
+- {bio}
+- {location}
+- {url}
+- {join_date}
+- {join_time}
+- {tweets}
+- {following}
+- {followers}
+- {likes}
+- {media}
+- {private}
+- {verified}
+- {avatar}
+```
+
+### Examples
 ```python
+#!/usr/bin/python3
 import twint
 
 c = twint.Config()
@@ -88,12 +119,26 @@ c.Search = "bitcoin"
 # Custom output format
 c.Format = "Tweet id: {id} | Username: {username}"
 
-twint.Search(c)
+twint.run.Search(c)
 ```
 
-## Custom CSV Formatting
+```python
+#!/usr/bin/python3
+import twint
 
-The following should be used as fieldnames in a list:
+c = twint.Config()
+c.Username = "twitter"
+c.Format = "Username: {username} | Bio: {bio} | Url: {url}"
+
+twint.run.Followers(c)
+```
+
+## Custom CSV/JSON Formatting
+
+The following can be used as fieldnames in a list:
+
+### With Search, Profile, Favorites:
+```
 - id
 - date
 - time
@@ -106,8 +151,32 @@ The following should be used as fieldnames in a list:
 - likes
 - hashtags
 - link
+- retweet
+- user_rt
+- mentions
+```
 
-### Example
+### With Followers, Following:
+```
+- id
+- name
+- username
+- bio
+- location
+- url
+- join_date
+- join_time
+- tweets
+- following
+- followers
+- likes
+- media
+- private
+- verified
+- avatar
+```
+
+### Examples
 ```python
 #!/usr/bin/python3
 import twint
@@ -119,4 +188,19 @@ c.Store_csv = True
 # CSV Fieldnames
 c.Custom = ["id", "user_id", "username", "tweet"]
 c.Output = "twitter.csv"
+
+twint.run.Search(c)
+```
+
+```python
+#!/usr/bin/python3
+import twint
+
+c = twint.Config()
+c.Username = "twitter"
+c.Store_json = True
+c.Custom = ["username, "bio", "avatar", "id"]
+c.Output = "twitter.json"
+
+twint.run.Followers(c)
 ```
