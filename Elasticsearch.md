@@ -34,7 +34,7 @@ Now that everything is up and running:
 
 2. Now we can create the index (that I already created): open your browser and go to `http://localhost:5601` (again, this is a default value), `Dev Tools` tab, copy&paste `index-tweets.json` and than click the green arrow. Expected output is 
 
-```
+```json
 {
   "acknowledged": true,
   "shards_acknowledged": true,
