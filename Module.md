@@ -128,6 +128,7 @@ import twint
 
 c = twint.Config()
 c.Username = "twitter"
+c.User_full = True
 c.Format = "Username: {username} | Bio: {bio} | Url: {url}"
 
 twint.run.Followers(c)
@@ -200,6 +201,7 @@ c = twint.Config()
 c.Username = "twitter"
 c.Store_json = True
 c.Custom = ["username, "bio", "avatar", "id"]
+c.User_full = True
 c.Output = "twitter.json"
 
 twint.run.Followers(c)
