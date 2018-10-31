@@ -187,8 +187,9 @@ c = twint.Config()
 c.Username = "twitter"
 c.Store_csv = True
 # CSV Fieldnames
-c.Custom = ["id", "user_id", "username", "tweet"]
-c.Output = "twitter.csv"
+c.Custom["tweet"] = ["id"]
+c.Custom["user"] = ["bio"]
+c.Output = "twitter"
 
 twint.run.Search(c)
 ```
@@ -200,9 +201,10 @@ import twint
 c = twint.Config()
 c.Username = "twitter"
 c.Store_json = True
-c.Custom = ["username, "bio", "avatar", "id"]
+c.Custom["tweet"] = ["id"]
+c.Custom["user"] = ["bio"]
 c.User_full = True
-c.Output = "twitter.json"
+c.Output = "twitter"
 
 twint.run.Followers(c)
 ```
