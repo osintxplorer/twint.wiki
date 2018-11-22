@@ -14,7 +14,6 @@ Command|Usage
 `--fruit`|Display Tweets with "low-hanging-fruit".
 `--tweets`|Display Tweets only.
 `--verified`|Display Tweets only from verified users (Use with `-s`).
-`--users`|Display users only (Use with `-s`).
 `--csv`|Write as a .csv file.
 `--json`|Write as a .json file.
 `--hashtags`|Extract hashtags.
@@ -53,7 +52,6 @@ A few simple examples to help you understand the basics:
 - `python3 twint.py -u username -o file.txt` - Scrape Tweets and save to file.txt.
 - `python3 twint.py -u username -o file.csv --csv` - Scrape Tweets and save as a csv file.
 - `python3 twint.py -u username --fruit` - Show Tweets with low-hanging fruit.
-- `python3 twint.py -s "Donald Trump" --verified --users` - List verified users that Tweet about Donald Trump.
 - `python3 twint.py -g="48.880048,2.385939,1km" -o file.csv --csv` - Scrape Tweets from a radius of 1km around a place in Paris and export them to a csv file.
 - `python3 twint.py -u username -es localhost:9200` - Output Tweets to Elasticsearch
 - `python3 twint.py -u username -o file.json --json` - Scrape Tweets and save as a json file.
