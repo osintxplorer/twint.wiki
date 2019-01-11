@@ -15,8 +15,8 @@
 ## Configuring Options
 
 ```
-Variable       Type
----------------------
+Variable             Type       Description
+--------------------------------------------
 Username             (string) - Twitter user's username
 User_id              (string) - Twitter user's user_id
 Search               (string) - Search terms
