@@ -54,14 +54,7 @@ Command|Usage
 
 If you would like to use Tor proxy, just type `--proxy-host tor` instead of `--proxy-host localhost --proxy-type socks5 --proxy-port 9050`.
 
-`--userlist` arg will override `--username` arg.
-
-## Low-Hanging Fruit
-The `--fruit` feature will display Tweets that *might* contain sensitive info such as:
-- Profiles from leaked databases (Myspace or LastFM)
-- Email addresses
-- Phone numbers
-- Keybase.io profiles
+`--userlist` arg will overwrite `--username` arg.
 
 ## Basic Examples and Combos.
 A few simple examples to help you understand the basics:
@@ -73,7 +66,6 @@ A few simple examples to help you understand the basics:
 - `python3 twint.py -u username --since 2015-12-20` - Collect Tweets that were tweeted since 2015-12-20.
 - `python3 twint.py -u username -o file.txt` - Scrape Tweets and save to file.txt.
 - `python3 twint.py -u username -o file.csv --csv` - Scrape Tweets and save as a csv file.
-- `python3 twint.py -u username --fruit` - Show Tweets with low-hanging fruit.
 - `python3 twint.py -g="48.880048,2.385939,1km" -o file.csv --csv` - Scrape Tweets from a radius of 1km around a place in Paris and export them to a csv file.
 - `python3 twint.py -u username -es localhost:9200` - Output Tweets to Elasticsearch
 - `python3 twint.py -u username -o file.json --json` - Scrape Tweets and save as a json file.
