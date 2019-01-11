@@ -163,25 +163,34 @@ twint.run.Followers(c)
 
 ## Custom CSV/JSON Formatting
 
-The following can be used as fieldnames in a list:
+### First thing first
+`config.Custom` is a JSON dict with `tweets` and `user` as keys, and with the proper attributes as values.
 
-### With Search, Profile, Favorites:
+### With Search, Profile, Favorites (`config.Custom['tweets']`):
 ```
 - id
+- conversation_id
+- created_at
 - date
 - time
 - timezone
 - user_id
 - username
+- name
+- place
 - tweet
-- replies
-- retweets
-- likes
+- mentions
+- urls
+- photos
+- replies_count
+- retweets_count
+- likes_count
+- location
 - hashtags
 - link
 - retweet
-- user_rt
-- mentions
+- quote_url
+- video
 ```
 
 ### With Followers, Following:
@@ -201,10 +210,14 @@ The following can be used as fieldnames in a list:
 - media
 - private
 - verified
-- avatar
+- profile_image_url
+- background_image
 ```
 
 ### Examples
+
+In this example Twint will create a directory named "twitter" and will save in two separate files (users.csv and tweets.csv). In `tweets.csv` will be stored only the **id** of every tweet. In `users.csv` will be stored only the **bio** of the user.
+
 ```python
 #!/usr/bin/python3
 import twint
@@ -221,6 +234,8 @@ c.Output = "twitter"
 twint.run.Search(c)
 ```
 
+In this example Twint will create one file called `users.csv` and will store **only** the bio of the scraped users.
+
 ```python
 #!/usr/bin/python3
 import twint
@@ -228,10 +243,9 @@ import twint
 c = twint.Config()
 c.Username = "twitter"
 c.Store_json = True
-c.Custom["tweet"] = ["id"]
 c.Custom["user"] = ["bio"]
 c.User_full = True
-c.Output = "twitter"
+c.Output = "users.csv"
 
 twint.run.Followers(c)
 ```
