@@ -1,8 +1,8 @@
 # Twint Module
 
 ## Install
-- `pip3 install twint`;
-- `pip3 install --upgrade -e git+https://github.com/twintproject/twint.git@origin/master#egg=twint`.
+- `pip3 install twint`
+- `pip3 install --upgrade -e git+https://github.com/twintproject/twint.git@origin/master#egg=twint`
 
 ## Main Functions
 
