@@ -1,34 +1,56 @@
 ## Options
 Command|Usage
 -------|-----------
-`-u`, `--username`|The user's Tweets you want to scrape.
+`-u`, `--username`|User's Tweets you want to scrape.
 `-s`, `--search`|Search for Tweets containing this word or phrase.
-`-g`, `--geo`|Retrieve tweets by geolocation. Format of the argument is lat,lon,range(km or mi).
-`--location`|Show user's location (Experimental).
+`-g`, `--geo`|Search for geocoded Tweets.
 `--near`|Near a specified city.
+`--location`|Show user's location (Experimental).
+`-l`, `--lang`|Search for Tweets in a specific language (See [language codes](https://github.com/haccer/twint/wiki/Langauge-codes)).
 `-o`, `--output`|Save output to a file.
-`-l` ,`--lang`|Search for Tweets in a specific language (See [language codes](https://github.com/haccer/twint/wiki/Langauge-codes))
-`-es`, `--elasticsearch`|Output to Elasticsearch
-`-t`, `--timedelta`|Time interval for every request
-`--year`|Filter Tweets before the specified year. 
-`--fruit`|Display Tweets with "low-hanging-fruit".
-`--tweets`|Display Tweets only.
-`--verified`|Display Tweets only from verified users (Use with `-s`).
-`--csv`|Write as a .csv file.
-`--json`|Write as a .json file.
-`--hashtags`|Extract hashtags.
-`--userid`|Search from Twitter user's ID.
-`--limit`|Number of Tweets to pull (Increments of 20).
-`--count`|Display number Tweets scraped at the end of session.
-`--stats`|Show number of replies, retweets, and likes.
-`--database`|Store Tweets in a SQLite database
+`-es`, `--elasticsearch`|Index to Elasticsearch.
+`-t`, `--timedelta`|Time interval for every request.
+`--year`|Filter Tweets before specified year.
 `--since`|Filter Tweets sent since date (Example: 2017-12-27).
 `--until`|Filter Tweets sent until date (Example: 2017-12-27).
-`--proxy-type`|The type of the proxy: Socks5, HTTP, etc.
-`--proxy-host`|The proxy hostname or IP.
+`--email`|Filter Tweets that might have email addresses.
+`--phone`|Filter Tweets that might have phone numbers.
+`--verified`|Display Tweets only from verified users (Use with -s).
+`--csv`|Write as .csv file.
+`--json`|Write as .json file.
+`--hashtags`|Output hashtags in seperate column.
+`--userid`|Twitter user id.
+`--limit`|Number of Tweets to pull (Increments of 20).
+`--count`|Display number of Tweets scraped at the end of session.
+`--stats`|Show number of replies, retweets, and likes.
+`-db`, `--database`|Store Tweets in a sqlite3 database.
+`--to`|Search Tweets to a user.
+`--all`|Search all Tweets associated with a user.
+`--followers`|Scrape a person's followers.
+`--following`|Scrape a person's follows.
+`--favorites`|Scrape Tweets a user has liked.
+`--proxy-type`|Socks5, HTTP, etc.
+`--proxy-host`|Proxy hostname or IP.
 `--proxy-port`|The port of the proxy server.
 `--essid`|Elasticsearch Session ID, use this to differentiate scraping sessions.
 `--userlist`|Userlist from list or file.
+`--retweets`|Include user's Retweets (Warning: limited).
+`--format`|Custom output format (See wiki for details).
+`--user-full`|Collect all user information (Use with followers or following only).
+`--profile-full`|Slow, but effective method of collecting a user's Tweets and RT.
+`--store-pandas`|Save Tweets in a DataFrame (Pandas) file.
+`--pandas-type`|Specify HDF5 or Pickle (HDF5 as default).
+`-it`, `--index-tweets`|Custom Elasticsearch Index name for Tweets.
+`-if`, `--index-follow`|Custom Elasticsearch Index name for Follows.
+`-iu`, `--index-users`|Custom Elasticsearch Index name for Users.
+`--debug`|Store information in debug logs.
+`--resume`|Resume from Tweet ID.
+`--videos`|Display only Tweets with videos.
+`--images`|Display only Tweets with images.
+`--media`|Display Tweets with only images or videos.
+`--replies`|Display replies to a subject.
+`-pc`, `--pandas-clean`|Automatically clean Pandas dataframe at every scrape.
+`--get-replies`|All replies to the tweet.
 
 If you would like to use Tor proxy, just type `--proxy-host tor` instead of `--proxy-host localhost --proxy-type socks5 --proxy-port 9050`.
 
