@@ -6,11 +6,12 @@
 
 ## Main Functions
 
-- `twint.run.Search()` - Fetch Tweets using the search filters (Normal).
-- `twint.run.Followers()` - Fetch a Twitter user's followers.
-- `twint.run.Following()` - Fetch who follows a Twitter user.
-- `twint.run.Favorites()` - Fetch Tweets a Twitter user has liked.
-- `twint.run.Profile()` - Fetch Tweets from a user's profile (Includes retweets).
+- `twint.run.Search()` - Fetch Tweets using the search filters (Normal);
+- `twint.run.Followers()` - Fetch a Twitter user's followers;
+- `twint.run.Following()` - Fetch who follows a Twitter user;
+- `twint.run.Favorites()` - Fetch Tweets a Twitter user has liked;
+- `twint.run.Profile()` - Fetch Tweets from a user's profile (Includes retweets);
+- `twint.run.Lookup()` - Fetch informations from a user's profile (bio, location, etc.).
 
 ## Configuring Options
 
@@ -217,6 +218,8 @@ twint.run.Followers(c)
 
 ### Examples
 
+#### Custom storing
+
 In this example Twint will create a directory named "twitter" and will save in two separate files (users.csv and tweets.csv). In `tweets.csv` will be stored only the **id** of every tweet. In `users.csv` will be stored only the **bio** of the user.
 
 ```python
@@ -249,4 +252,15 @@ c.User_full = True
 c.Output = "users.csv"
 
 twint.run.Followers(c)
+```
+
+#### Fetch informations from a user's profile
+
+```python
+import twint
+
+c = twint.Config()
+c.Username = "twitter"
+
+twint.run.Lookup(c)
 ```
