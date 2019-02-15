@@ -264,3 +264,55 @@ c.Username = "twitter"
 
 twint.run.Lookup(c)
 ```
+
+#### Save data (tweets, users, ...) in lists (RAM)
+
+```python
+import twint
+
+c = twint.Config()
+
+c.Username = 'noneprivacy'
+c.Limit = 10
+c.Store_object = True
+
+twint.run.Search(c)
+tweets = twint.output.tweets_object
+```
+
+```python
+import twint
+
+c = twint.Config()
+
+c.Username = 'noneprivacy'
+c.Limit = 10
+c.Store_object = True
+
+twint.run.Followers(c)
+followers = twint.output.follow_object
+```
+The structure of `followers` is:
+```json
+{ username:
+    { 'followers':
+        [...]
+    }
+}
+```
+
+```python
+import twint
+
+c = twint.Config()
+
+c.Username = 'noneprivacy'
+c.Limit = 10
+c.Store_object = True
+c.User_full = True
+
+twint.run.Followers(c)
+users = twint.output.user_object
+```
+
+Here `users` is a list of `twint.user.user` class elements.
