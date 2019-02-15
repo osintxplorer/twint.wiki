@@ -30,23 +30,16 @@ If you are not getting these outputs I suggest you to dig in the corresponding d
 
 Now that everything is up and running:
 
-1. Index some data: `python3.6 twint.py --elasticsearch localhost:9200 -u user --database twint.db` (the `--database` arg is optional, `--elasticsearch` is mandatory and its value is for default settings, as in our case;
-
-2. Now we can create the index (that I already created): open your browser and go to `http://localhost:5601` (again, this is a default value), `Dev Tools` tab, copy&paste `index-tweets.json` and than click the green arrow. Expected output is 
-
-```json
-{
-  "acknowledged": true,
-  "shards_acknowledged": true,
-  "index": "twint"
-}
-```
+1. Index some data: `python3.6 twint.py --elasticsearch localhost:9200 -u user` (`--elasticsearch` is mandatory and its value is for default settings, as in our case. This is the expected output:
+![image](https://i.imgur.com/OT3kIcg.png)
 
 3. Go to `Management` tab, `Index Patterns`, `Create Index Pattern`, `Index Pattern: twint` and choose `datestamp` as time field;
+![image1](https://i.imgur.com/hDT9ADk.png)
+![image2](https://i.imgur.com/VKy2Jvx.png)
 
-4. Go to the `Discover` tab, choose `twint` and you should see something like this:
+4. Go to the `Discover` tab, choose `twinttweets` and you should see something like this:
 
-![1](https://i.imgur.com/Ut9173J.png)
+![1](https://i.imgur.com/MuQRgBe.png)
 
 ### Visualizations setup
 So now we have some data to play with but we need to visualize it as we want some meaning.
