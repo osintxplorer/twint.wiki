@@ -77,7 +77,32 @@ Pretty easy:
 - create new one;
 - add previously created visualizations.
 
-### Filter out for a specific user
-As you can see in the image, on the top there is a search bar where type `username:handle` for the user `@handle`.
+### Query How-to 
+1. Filter-out tweets for a specific username: `username: handle`, where `handle` is `@handle`;
+2. Filter-out tweets for a specific user_id: `user_id: 0123456`;
+3. Filter-out tweets for a specific word in the tweet: `tweet: osint`;
+4. Define specific timestamp intervals: click on the clock in the top right corner;
+5. Concatenate conditions: Lucene syntax has some logic built-in, operators like `AND` and `OR` are useful to restrict the data that you want to study.
 
-Now you have a basic setup. More is about to come.
+[Here](https://www.elastic.co/guide/en/kibana/current/lucene-query.html) a short article about Lucene Query Syntax.
+
+### Examples
+Search for every tweet from "@John" and "@Janet":
+`username: John OR username: Janet`
+
+Search for tweets from "myearthquakeapp" and restrict the result for earthquakes with magnitude between 5.0 and 5.9:
+`username: myearthquakeapp AND tweet: 5.?`
+
+Search for tweets with at least 5 likes:
+`nlikes: [5 TO *]` and similarly tweets with at least 1 like but less than 10 `nlikes: [1 TO 10]` (`[]` extremes included, `{}` extremes excluded)
+
+### Ready-to-Use Visualizations
+With the newest versions of Kibana users can export objects, for example, but not limited to, visualizations and dashboards. 
+
+Making visualizations is a simple but not easy process, you have to combine how you want to index data and how you want to visualize it.
+
+To help you getting started with Twint and Elasticsearch, I made some basic visualization and a dashboard. To use them you have just to import them: go to `Management` tab (the gear), `Saved Objects`, `Import` and then select `visualizations.json`, repeat the process for `dashboard.json`. 
+After this just to go `Dashboard` tab and click on `Twint Dashboard`.
+
+![2](https://i.imgur.com/iaH3s7z.png)
+![3](https://i.imgur.com/hVeCrqL.png)
