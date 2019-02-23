@@ -43,6 +43,7 @@ Command|Usage
 `-it`, `--index-tweets`|Custom Elasticsearch Index name for Tweets.
 `-if`, `--index-follow`|Custom Elasticsearch Index name for Follows.
 `-iu`, `--index-users`|Custom Elasticsearch Index name for Users.
+`-dt`, `--doc-type`|Custom Elasticsearch document type.
 `--debug`|Store information in debug logs.
 `--resume`|Resume from Tweet ID.
 `--videos`|Display only Tweets with videos.
