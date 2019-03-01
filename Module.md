@@ -220,7 +220,7 @@ twint.run.Followers(c)
 
 #### Custom storing
 
-In this example Twint will create a directory named "twitter" and will save in two separate files (users.csv and tweets.csv). In `tweets.csv` will be stored only the **id** of every tweet. In `users.csv` will be stored only the **bio** of the user.
+In this example Twint will create a directory named "twitter" and will save tweets in `tweets.csv`. For every tweet will be stored only the **id** of every tweet.
 
 ```python
 #!/usr/bin/python3
@@ -232,7 +232,7 @@ c.Username = "twitter"
 c.Store_csv = True
 # CSV Fieldnames
 c.Custom["tweet"] = ["id"]
-c.Custom["user"] = ["bio"]
+# Name of the directory
 c.Output = "twitter"
 
 twint.run.Search(c)
