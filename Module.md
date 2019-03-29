@@ -24,7 +24,7 @@ Search               (string) - Search terms
 Geo                  (string) - Geo coordinates (lat,lon,km/mi.)
 Location             (bool)   - Set to True to attempt to grab a Twitter user's location (slow).
 Near                 (string) - Near a certain City (Example: london)
-Lang                 (string) - Compatible language codes: https://github.com/haccer/twint/wiki/Langauge-codes
+Lang                 (string) - Compatible language codes: https://github.com/twintproject/twint/wiki/Langauge-codes
 Output               (string) - Name of the output file.
 Elasticsearch        (string) - Elasticsearch instance
 Timedelta            (int)    - Time interval for every request (days)
