@@ -1,7 +1,6 @@
 # Twint Module
 
 ## Install
-- `pip3 install twint`
 - `pip3 install --upgrade -e git+https://github.com/twintproject/twint.git@origin/master#egg=twint`
 
 ## Main Functions
@@ -263,6 +262,19 @@ c = twint.Config()
 c.Username = "twitter"
 
 twint.run.Lookup(c)
+```
+
+#### Fetch Tweets from a user's profile (Includes retweets)
+
+Please note that fields like `config.Since` and `config.Until` can't be applied here. `config.Limit`, `config.Elasticsearch` and others can still be applied. In general, arguments for the search, so since, until, media images, videos, since, year, until, timedelta, can't be applied here.
+
+```python
+import twint
+
+c = twint.Config()
+c.Username = "twitter"
+
+twint.run.Profile(c)
 ```
 
 #### Save data (tweets, users, ...) in lists (RAM)
