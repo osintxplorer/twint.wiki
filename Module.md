@@ -57,7 +57,7 @@ Index_follow         (string) - Custom Elasticsearch Index name for Follows (def
 Index_users          (string) - Custom Elasticsearch Index name for Users (default: twintuser).
 Index_type           (string) - Custom Elasticsearch Document type (default: items).
 Retries_count        (int)    - Number of retries of requests (default: 10).
-Resume               (int)    - Resume from a specific tweet id (**currently broken, January 11, 2019**).
+Resume               (int)    - Resume from a specific tweet id.
 Images               (bool)   - Display only Tweets with images.
 Videos               (bool)   - Display only Tweets with videos.
 Media                (bool)   - Display Tweets with only images or videos.
