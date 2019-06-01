@@ -112,21 +112,30 @@ You can have Twint output with your own custom format.
 ### With Search, Profile, Favorites:
 ```
 - {id}
+- {conversation_id}
+- {created_at}
 - {date}
 - {time}
+- {timezone}
 - {user_id}
 - {username}
-- {timezone}
+- {name}
+- {place}
 - {tweet}
-- {hashtags}
-- {location}
-- {replies}
-- {retweets}
-- {likes}
-- {link}
-- {is_retweet}
-- {user_rt}
 - {mentions}
+- {urls}
+- {photos}
+- {replies_count}
+- {retweets_count}
+- {likes_count}
+- {location}
+- {hashtags}
+- {cashtags}
+- {link}
+- {retweet}
+- {quote_url}
+- {video}
+- {user_rt_id}
 ```
 
 ### With Followers, Following:
@@ -201,10 +210,12 @@ twint.run.Followers(c)
 - likes_count
 - location
 - hashtags
+- cashtags
 - link
 - retweet
 - quote_url
 - video
+- user_rt_id
 ```
 
 ### With Followers, Following:
