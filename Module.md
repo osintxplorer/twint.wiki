@@ -57,7 +57,7 @@ Index_follow         (string) - Custom Elasticsearch Index name for Follows (def
 Index_users          (string) - Custom Elasticsearch Index name for Users (default: twintuser).
 Index_type           (string) - Custom Elasticsearch Document type (default: items).
 Retries_count        (int)    - Number of retries of requests (default: 10).
-Resume               (int)    - Resume from a specific tweet id.
+Resume               (string) - Resume from the latest scraped tweet ID, specify the filename that contains the ID.
 Images               (bool)   - Display only Tweets with images.
 Videos               (bool)   - Display only Tweets with videos.
 Media                (bool)   - Display Tweets with only images or videos.
@@ -89,6 +89,19 @@ c.Search = "Fruit"
 # Start search
 twint.run.Search(c)
 ```
+#### How To Resume
+Twint will save the latest `min_position` to a file, it will automatically resume from the stored id if the file will be specified. If `history_ids.txt` does not exist, a new one will created and there will be saved the last scraped tweet ID
+
+```python
+import twint
+
+c = twint.Config()
+c.Username = "target"
+c.Resume = "history_ids.txt"
+
+twint.run.Search(c)
+```
+
 
 # Custom Formating
 
