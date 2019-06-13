@@ -52,6 +52,8 @@ Command|Usage
 `--replies`|Display replies to a subject.
 `-pc`, `--pandas-clean`|Automatically clean Pandas dataframe at every scrape.
 `--get-replies`|All replies to the tweet.
+`-pt`, `--popular-tweets`|Scrape popular tweets instead of recent ones.
+`-sc`, `--skip-certs`|Skip certs verification, useful for SSC.
 
 If you would like to use Tor proxy, just type `--proxy-host tor` instead of `--proxy-host localhost --proxy-type socks5 --proxy-port 9050`.
 
