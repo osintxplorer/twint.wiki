@@ -74,7 +74,7 @@ Retweets             (bool)   - Display replies to a subject.
 Hide_output          (bool)   - Hide output.
 Get_replies          (bool)   - All replies to the tweet.
 Popular_tweets       (bool)   - Scrape popular tweets, not most recent (default: False).
-Skip_certs           (bbol)   - Skip certs verification for Elasticsearch, useful for SSC (default: False).
+Skip_certs           (bool)   - Skip certs verification for Elasticsearch, useful for SSC (default: False).
 ```
 
 ## Example
