@@ -318,6 +318,26 @@ twint.run.Search(c)
 tweets = twint.output.tweets_object
 ```
 
+Or you can just specify which list to store tweets:
+
+```python
+import twint
+
+tweets = []
+
+c = twint.Config()
+
+c.Username = 'noneprivacy'
+c.Limit = 10
+c.Store_object = True
+c.Store_object_tweets_list = tweets
+
+twint.run.Search(c)
+# now 'tweets' contains the tweets
+# twint.output.tweets_object` is empty
+```
+
+
 ```python
 import twint
 
