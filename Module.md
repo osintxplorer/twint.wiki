@@ -130,16 +130,17 @@ You can have Twint output with your own custom format.
 - {replies_count}
 - {retweets_count}
 - {likes_count}
-- {location}
 - {hashtags}
 - {cashtags}
 - {link}
 - {retweet}
 - {quote_url}
 - {video}
-- {user_rt_id}
+- {user_rt_id}*
+- {near}*
+- {geo}*
 ```
-
+*: might not be always present
 ### With Followers, Following:
 ```
 - {id}
@@ -210,16 +211,17 @@ twint.run.Followers(c)
 - replies_count
 - retweets_count
 - likes_count
-- location
 - hashtags
 - cashtags
 - link
 - retweet
 - quote_url
 - video
-- user_rt_id
+- user_rt_id*
+- near*
+- geo*
 ```
-
+*: might be always present
 ### With Followers, Following:
 ```
 - id
