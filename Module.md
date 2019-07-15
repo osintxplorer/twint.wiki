@@ -307,6 +307,8 @@ twint.run.Profile(c)
 
 #### Save data (tweets, users, ...) in lists (RAM)
 
+##### Tweets
+
 ```python
 import twint
 
@@ -338,7 +340,9 @@ twint.run.Search(c)
 # now 'tweets' contains the tweets
 # twint.output.tweets_object` is empty
 ```
+In both cases, `tweets` is a list.
 
+##### Following/Followers
 
 ```python
 import twint
@@ -352,14 +356,9 @@ c.Store_object = True
 twint.run.Followers(c)
 followers = twint.output.follow_object
 ```
-The structure of `followers` is:
-```json
-{ username:
-    { 'followers':
-        [...]
-    }
-}
-```
+Where `twint.output.follow_object` is a list
+
+##### Users' info
 
 ```python
 import twint
