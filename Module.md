@@ -319,7 +319,7 @@ c.Limit = 10
 c.Store_object = True
 
 twint.run.Search(c)
-tweets = twint.output.tweets_object
+tweets = twint.output.tweets_list
 ```
 
 Or you can just specify which list to store tweets:
