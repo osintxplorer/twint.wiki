@@ -354,7 +354,7 @@ c.Limit = 10
 c.Store_object = True
 
 twint.run.Followers(c)
-followers = twint.output.follow_object
+followers = twint.output.follows_object
 ```
 Where `twint.output.follow_object` is a list
 
@@ -371,7 +371,7 @@ c.Store_object = True
 c.User_full = True
 
 twint.run.Followers(c)
-users = twint.output.user_object
+users = twint.output.users_object
 ```
 
 Here `users` is a list of `twint.user.user` class elements.
