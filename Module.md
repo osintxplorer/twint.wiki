@@ -338,7 +338,7 @@ c.Store_object_tweets_list = tweets
 
 twint.run.Search(c)
 # now 'tweets' contains the tweets
-# twint.output.tweets_object` is empty
+# twint.output.tweets_list` is empty
 ```
 In both cases, `tweets` is a list.
 
@@ -354,9 +354,9 @@ c.Limit = 10
 c.Store_object = True
 
 twint.run.Followers(c)
-followers = twint.output.follows_object
+followers = twint.output.follows_list
 ```
-Where `twint.output.follow_object` is a list
+Where `twint.output.follows_list` is a list
 
 ##### Users' info
 
@@ -371,7 +371,7 @@ c.Store_object = True
 c.User_full = True
 
 twint.run.Followers(c)
-users = twint.output.users_object
+users = twint.output.users_list
 ```
 
 Here `users` is a list of `twint.user.user` class elements.
