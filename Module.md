@@ -2,6 +2,7 @@
 
 ## Install
 - `pip3 install --user --upgrade -e git+https://github.com/twintproject/twint.git@origin/master#egg=twint`
+- clone the repository, move in to the directory and run `python setup.py install`
 
 ## Main Functions
 
