@@ -41,7 +41,7 @@ Show_hashtags        (bool)   - Set to True to show hashtags in the terminal out
 Limit                (int)    - Number of Tweets to pull (Increments of 20).
 Count                (bool)   - Count the total number of Tweets fetched.
 Stats                (bool)   - Set to True to show Tweet stats in the terminal output.
-Database             (string) - Store Tweets in a sqlite3 database. Set this to the DB. (Example: twitter.db)
+Database             (string) - Store Tweets in a sqlite3 database.
 To                   (string) - Display Tweets tweeted _to_ the specified user.
 All                  (string) - Display all Tweets associated with the mentioned user.
 Debug                (bool)   - Store information in debug logs.
@@ -69,11 +69,10 @@ Pandas_au            (bool)   - Automatically update the Pandas dataframe at eve
 Proxy_host           (string) - Proxy hostname or IP.
 Proxy_port           (int)    - Proxy port.
 Proxy_type           (string) - Proxy type.
-Tor_control_port     (int) - Tor control port.
+Tor_control_port     (int)    - Tor control port.
 Tor_control_password (string) - Tor control password (not hashed).
-Retweets             (bool)   - Display replies to a subject.
+Retweets             (bool)   - Get retweets done by the user.
 Hide_output          (bool)   - Hide output.
-Get_replies          (bool)   - All replies to the tweet.
 Popular_tweets       (bool)   - Scrape popular tweets, not most recent (default: False).
 Skip_certs           (bool)   - Skip certs verification for Elasticsearch, useful for SSC (default: False).
 ```
