@@ -62,17 +62,17 @@ If you would like to use Tor proxy, just type `--proxy-host tor` instead of `--p
 ## Basic Examples and Combos.
 A few simple examples to help you understand the basics:
 
-- `python3 twint.py -u username` - Scrape all the Tweets from *user*'s timeline.
-- `python3 twint.py -u username -s pineapple` - Scrape all Tweets from the *user*'s timeline containing _pineapple_.
-- `python3 twint.py -s pineapple` - Collect every Tweet containing *pineapple* from everyone's Tweets.
-- `python3 twint.py -u username --year 2014` - Collect Tweets that were tweeted **before** 2014.
-- `python3 twint.py -u username --since 2015-12-20` - Collect Tweets that were tweeted since 2015-12-20.
-- `python3 twint.py -u username -o file.txt` - Scrape Tweets and save to file.txt.
-- `python3 twint.py -u username -o file.csv --csv` - Scrape Tweets and save as a csv file.
-- `python3 twint.py -g="48.880048,2.385939,1km" -o file.csv --csv` - Scrape Tweets from a radius of 1km around a place in Paris and export them to a csv file.
-- `python3 twint.py -u username -es localhost:9200` - Output Tweets to Elasticsearch
-- `python3 twint.py -u username -o file.json --json` - Scrape Tweets and save as a json file.
-- `python3 twint.py -u username --database tweets.db` - Save Tweets to a SQLite database.
-- `python3 twint.py -u username --followers` - Scrape a Twitter user's followers.
-- `python3 twint.py -u username --following` - Scrape who a Twitter user follows.
-- `python3 twint.py -u username --favorites` - Collect all the Tweets a user has favorited.
+- `twint -u username` - Scrape all the Tweets from *user*'s timeline.
+- `twint -u username -s pineapple` - Scrape all Tweets from the *user*'s timeline containing _pineapple_.
+- `twint -s pineapple` - Collect every Tweet containing *pineapple* from everyone's Tweets.
+- `twint -u username --year 2014` - Collect Tweets that were tweeted **before** 2014.
+- `twint -u username --since 2015-12-20` - Collect Tweets that were tweeted since 2015-12-20.
+- `twint -u username -o file.txt` - Scrape Tweets and save to file.txt.
+- `twint -u username -o file.csv --csv` - Scrape Tweets and save as a csv file.
+- `twint -g="48.880048,2.385939,1km" -o file.csv --csv` - Scrape Tweets from a radius of 1km around a place in Paris and export them to a csv file.
+- `twint -u username -es localhost:9200` - Output Tweets to Elasticsearch
+- `twint -u username -o file.json --json` - Scrape Tweets and save as a json file.
+- `twint -u username --database tweets.db` - Save Tweets to a SQLite database.
+- `twint -u username --followers` - Scrape a Twitter user's followers.
+- `twint -u username --following` - Scrape who a Twitter user follows.
+- `twint -u username --favorites` - Collect all the Tweets a user has favorited.
