@@ -54,6 +54,8 @@ Command|Usage
 `--get-replies`|All replies to the tweet.
 `-pt`, `--popular-tweets`|Scrape popular tweets instead of recent ones.
 `-sc`, `--skip-certs`|Skip certs verification, useful for SSC.
+`-ho`, `--hide-output`|Hide output, no tweets will be displayed.
+`-nt`, `--native-retweets`|Filter the results for retweets only (a few tweets will be returned!).
 
 If you would like to use Tor proxy, just type `--proxy-host tor` instead of `--proxy-host localhost --proxy-type socks5 --proxy-port 9050`.
 
