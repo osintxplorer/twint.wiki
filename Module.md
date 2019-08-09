@@ -13,7 +13,7 @@
 - `twint.run.Profile()` - Fetch Tweets from a user's profile (Includes retweets);
 - `twint.run.Lookup()` - Fetch informations from a user's profile (bio, location, etc.).
 
-## Configuring Options
+## Configuration Options
 
 ```
 Variable             Type       Description
@@ -75,6 +75,7 @@ Retweets             (bool)   - Get retweets done by the user.
 Hide_output          (bool)   - Hide output.
 Popular_tweets       (bool)   - Scrape popular tweets, not most recent (default: False).
 Skip_certs           (bool)   - Skip certs verification for Elasticsearch, useful for SSC (default: False).
+Native_retweets      (bool)   - Filter the results for retweets only (warning: a few tweets will be returned!).
 ```
 
 ## Example
