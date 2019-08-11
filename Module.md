@@ -1,6 +1,7 @@
 # Twint Module
 
 ## Install
+- `pip3 install twint`
 - `pip3 install --user --upgrade -e git+https://github.com/twintproject/twint.git@origin/master#egg=twint`
 - clone the repository, move in to the directory and run `python setup.py install`
 
@@ -76,24 +77,17 @@ Hide_output          (bool)   - Hide output.
 Popular_tweets       (bool)   - Scrape popular tweets, not most recent (default: False).
 Skip_certs           (bool)   - Skip certs verification for Elasticsearch, useful for SSC (default: False).
 Native_retweets      (bool)   - Filter the results for retweets only (warning: a few tweets will be returned!).
+Min_likes            (int)    - Filter the tweets by minimum number of likes.
+Min_retweets         (int)    - Filter the tweets by minimum number of retweets.
+Min_replies          (int)    - Filter the tweets by minimum number of replies.
+Links                (string) - Include or exclude tweets containing one o more links. If not specified you will get both tweets that might contain links or not. (please specify `include` or `exclude`)
+Source               (string) - Filter the tweets for specific source client. (example: `--source "Twitter Web Client"`)
+Members_list         (string) - Filter the tweets sent by users in a given list.
+Filter_retweets      (bool)   - Exclude retweets from the results.
 ```
 
-## Example
-
-```python
-# Import the module
-import twint
-
-# Set up TWINT config
-c = twint.Config()
-c.Username = "now"
-c.Search = "Fruit"
-
-# Start search
-twint.run.Search(c)
-```
-#### How To Resume
-Twint will save the latest `min_position` to a file, it will automatically resume from the stored id if the file will be specified. If `history_ids.txt` does not exist, a new one will created and there will be saved the last scraped tweet ID
+## How To Resume
+Twint will save the latest `min_position` to a file, it will automatically resume from the stored id if the file is  specified. If `history_ids.txt` does not exist, a new one will created and there will be saved the latest scraped tweet ID
 
 ```python
 import twint
@@ -106,13 +100,13 @@ twint.run.Search(c)
 ```
 
 
-# Custom Formating
+## Custom Formatting
 
 You can have Twint output with your own custom format.
 
-## Custom formatting options
+### Custom formatting options
 
-### With Search, Profile, Favorites:
+#### With Search, Profile, Favorites:
 ```
 - {id}
 - {conversation_id}
@@ -137,12 +131,12 @@ You can have Twint output with your own custom format.
 - {retweet}
 - {quote_url}
 - {video}
-- {user_rt_id}*
-- {near}*
-- {geo}*
+- {user_rt_id}
+- {near}
+- {geo}
 ```
-*: might not be always present
-### With Followers, Following:
+
+#### With Followers, Following:
 ```
 - {id}
 - {name}
@@ -162,7 +156,8 @@ You can have Twint output with your own custom format.
 - {avatar}
 ```
 
-### Examples
+### Formatting the output
+
 ```python
 #!/usr/bin/python3
 import twint
@@ -188,12 +183,12 @@ c.Format = "Username: {username} | Bio: {bio} | Url: {url}"
 twint.run.Followers(c)
 ```
 
-## Custom CSV/JSON Formatting
+### Custom CSV/JSON Formatting
 
-### First thing first
+#### First thing first
 `config.Custom` is a JSON dict with `tweets` and `user` as keys, and with the proper attributes as values.
 
-### With Search, Profile, Favorites (`config.Custom['tweets']`):
+#### With Search, Profile, Favorites (`config.Custom['tweets']`):
 ```
 - id
 - conversation_id
@@ -218,12 +213,12 @@ twint.run.Followers(c)
 - retweet
 - quote_url
 - video
-- user_rt_id*
-- near*
-- geo*
+- user_rt_id
+- near
+- geo
 ```
-*: might be always present
-### With Followers, Following:
+
+#### With Followers, Following:
 ```
 - id
 - name
@@ -243,10 +238,6 @@ twint.run.Followers(c)
 - profile_image_url
 - background_image
 ```
-
-### Examples
-
-#### Custom storing
 
 In this example Twint will create a directory named "twitter" and will save tweets in `tweets.csv`. For every tweet will be stored only the **id** of every tweet.
 
@@ -282,7 +273,7 @@ c.Output = "users.csv"
 twint.run.Followers(c)
 ```
 
-#### Fetch informations from a user's profile
+## Fetch information from a user's profile
 
 ```python
 import twint
@@ -293,22 +284,9 @@ c.Username = "twitter"
 twint.run.Lookup(c)
 ```
 
-#### Fetch Tweets from a user's profile (Includes retweets)
+## Save data (tweets, users, ...) in lists (RAM)
 
-Please note that fields like `config.Since` and `config.Until` can't be applied here. `config.Limit`, `config.Elasticsearch` and others can still be applied. In general, arguments for the search, so since, until, media images, videos, since, year, until, timedelta, can't be applied here.
-
-```python
-import twint
-
-c = twint.Config()
-c.Username = "twitter"
-
-twint.run.Profile(c)
-```
-
-#### Save data (tweets, users, ...) in lists (RAM)
-
-##### Tweets
+### Tweets
 
 ```python
 import twint
@@ -323,7 +301,7 @@ twint.run.Search(c)
 tweets = twint.output.tweets_list
 ```
 
-Or you can just specify which list to store tweets:
+Or you can just specify which list to store tweets in:
 
 ```python
 import twint
@@ -343,7 +321,7 @@ twint.run.Search(c)
 ```
 In both cases, `tweets` is a list.
 
-##### Following/Followers
+### Following/Followers
 
 ```python
 import twint
@@ -359,7 +337,7 @@ followers = twint.output.follows_list
 ```
 Where `twint.output.follows_list` is a list
 
-##### Users' info
+### Users' info
 
 ```python
 import twint
@@ -376,3 +354,83 @@ users = twint.output.users_list
 ```
 
 Here `users` is a list of `twint.user.user` class elements.
+
+## Fetch Tweets from a user's profile (Includes some retweets)
+
+Please note that fields like `config.Since` and `config.Until` can't be applied here. `config.Limit`, `config.Elasticsearch` and others can still be applied. In general, arguments for the search, so since, until, media images, videos, since, year, until, timedelta, can't be applied here.
+
+```python
+import twint
+
+c = twint.Config()
+c.Username = "twitter"
+
+twint.run.Profile(c)
+```
+
+## Other examples
+
+### 1 - Return tweets sent by an user that contain links
+
+#### CLI
+`twint -u username --links include`
+
+#### Script
+```python
+import twint
+
+c = twint.Config()
+c.Username = "username"
+c.Links = "include"
+
+twint.run.Search(c)
+```
+
+### 2 - Return tweets sent by an user that used the web client
+
+#### CLI
+`twint -u username --source "Twitter Web Client"`
+
+#### Script
+```python
+import twint
+
+c = twint.Config()
+c.Username = "username"
+c.Source = "Twitter Web Client"
+
+twint.run.Search(c)
+```
+
+### 3 - Return tweets containg a specific keyword and that have at least 5 liks
+
+#### CLI
+`twint -s keyword --min-likes 5`
+
+#### Script
+```python
+import twint
+
+c = twint.Config()
+c.Search = "keyword"
+c.Min_likes = 5
+
+twint.run.Search(c)
+```
+
+### 4 - Return tweets containg a specific keyword, that have at least 5 likes and that are part of a given users list
+
+#### CLI
+`twint -s keyword --min-likes 5 --members-list "ph055a/osint"`
+
+#### Script
+```python
+import twint
+
+c = twint.Config()
+c.Search = "keyword"
+c.Min_likes = 5
+c.Members_list = "ph055a/osint"
+
+twint.run.Search(c)
+```
