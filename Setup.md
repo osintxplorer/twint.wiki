@@ -1,6 +1,6 @@
 # Installing
 
-You can install Twint in three ways. Which one to use is up to your needs, if you don't know what to use, running `pip3 install twint` is suggested.
+You can install Twint in three ways. Which one to use is up to your needs, if you don't know which one to use, running `pip3 install twint` is suggested.
 
 ## 1 - Git:
 
