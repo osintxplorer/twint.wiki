@@ -30,7 +30,7 @@ These attributes can be used to format the output (`config.Format`) and to custo
 - `twint.run.Followers`
 - `twint.run.Following`
 
-## Example
+## Examples
 
 ### Formatting
 
