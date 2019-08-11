@@ -16,4 +16,5 @@
 ### [Storing objects in ELK](https://github.com/twintproject/twint/wiki/Storing-objects-in-an-Elasticsearch-instance)
 ***
 ## [Other examples](https://github.com/twintproject/twint/wiki/Other-examples)
-
+***
+## [Langauge codes](https://github.com/twintproject/twint/wiki/Langauge-codes)
