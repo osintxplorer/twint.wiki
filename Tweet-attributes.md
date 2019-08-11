@@ -62,7 +62,7 @@ import twint
 
 c = twint.Config()
 c.Username = "username"
-c.Custom["users"] = ["id", "username"]
+c.Custom["tweets"] = ["id", "username"]
 c.Output = "tweets.csv"
 c.Store_csv = True
 
