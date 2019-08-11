@@ -33,3 +33,42 @@ These attributes can be used when formatting the output (`config.Format`) and cu
 - {geo}
 - {source}
 ```
+
+# Formatting and customizing
+
+`tweet` objects are returned while scraping for tweets, so when one of these functions is used:
+- `twint.run.Search`
+- `twint.run.Profile`
+- `twint.run.Favorites`
+
+## Examples
+
+### Formatting
+
+```python
+import twint
+
+c = twint.Config()
+c.Username = "username"
+c.Format = "ID {id} | Username {username}"
+
+twint.run.Search(c)
+```
+
+### Customizing
+
+```python
+import twint
+
+c = twint.Config()
+c.Username = "username"
+c.Custom["users"] = ["id", "username"]
+c.Output = "tweets.csv"
+c.Store_csv = True
+
+twint.run.Search(c)
+```
+
+# Warning
+
+Please remember that Twitter limits how much you can scroll in the user's timeline. So you might not be able to get all the tweets while running `.Profile` or `.Favorites`
