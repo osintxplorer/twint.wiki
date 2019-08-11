@@ -56,6 +56,13 @@ Command|Usage
 `-sc`, `--skip-certs`|Skip certs verification, useful for SSC.
 `-ho`, `--hide-output`|Hide output, no tweets will be displayed.
 `-nt`, `--native-retweets`|Filter the results for retweets only (a few tweets will be returned!).
+`--min-likes`|Filter the tweets by minimum number of likes.
+`--min-retweets`|Filter the tweets by minimum number of retweets.
+`--min-replies`|Filter the tweets by minimum number of replies.
+`--links`|Include or exclude tweets containing one o more links. If not specified you will get both tweets that might contain links or not.
+`--source`|Filter the tweets for specific source client.
+`--members-list`|Filter the tweets sent by users in a given list.
+`-fr`,`--filter-retweets`|Exclude retweets from the results.
 
 If you would like to use Tor proxy, just type `--proxy-host tor` instead of `--proxy-host localhost --proxy-type socks5 --proxy-port 9050`.
 
