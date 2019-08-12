@@ -55,7 +55,7 @@ Command|Usage
 `-pt`, `--popular-tweets`|Scrape popular tweets instead of recent ones.
 `-sc`, `--skip-certs`|Skip certs verification, useful for SSC.
 `-ho`, `--hide-output`|Hide output, no tweets will be displayed.
-`-nt`, `--native-retweets`|Filter the results for retweets only (a few tweets will be returned!).
+`-nr`, `--native-retweets`|Filter the results for retweets only (a few tweets will be returned!).
 `--min-likes`|Filter the tweets by minimum number of likes.
 `--min-retweets`|Filter the tweets by minimum number of retweets.
 `--min-replies`|Filter the tweets by minimum number of replies.
