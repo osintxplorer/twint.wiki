@@ -141,6 +141,7 @@ Other parameters are used for networking options:
 Formatting the output:
 - Format
 - Hide_output
+- Lowercase
 
 Customizing the output (CSV, JSON and plain only):
 - Custom
