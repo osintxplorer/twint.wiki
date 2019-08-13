@@ -13,6 +13,7 @@
 ## Advanced usage
 ### [Storing objects in RAM](https://github.com/twintproject/twint/wiki/Storing-objects-in-RAM)
 ### [Storing objects in a DB](https://github.com/twintproject/twint/wiki/Storing-objects-in-a-DB)
+### [Storing objects in Pandas dataframes](https://github.com/twintproject/twint/wiki/Pandas-integration)
 ### [Storing objects in ELK](https://github.com/twintproject/twint/wiki/Storing-objects-in-an-Elasticsearch-instance)
 ***
 ## [Other examples](https://github.com/twintproject/twint/wiki/Other-examples)
