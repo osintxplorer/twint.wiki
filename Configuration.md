@@ -41,13 +41,11 @@ Pandas               (bool)   - Enable Pandas integration.
 Index_tweets         (string) - Custom Elasticsearch Index name for Tweets (default: twinttweets).
 Index_follow         (string) - Custom Elasticsearch Index name for Follows (default: twintgraph).
 Index_users          (string) - Custom Elasticsearch Index name for Users (default: twintuser).
-Index_type           (string) - Custom Elasticsearch Document type (default: items).
 Retries_count        (int)    - Number of retries of requests (default: 10).
 Resume               (string) - Resume from the latest scraped tweet ID, specify the filename that contains the ID.
 Images               (bool)   - Display only Tweets with images.
 Videos               (bool)   - Display only Tweets with videos.
 Media                (bool)   - Display Tweets with only images or videos.
-Replies              (bool)   - Display replies to a subject.
 Pandas_clean         (bool)   - Automatically clean Pandas dataframe at every scrape.
 Lowercase            (bool)   - Automatically convert uppercases in lowercases.
 Pandas_au            (bool)   - Automatically update the Pandas dataframe at every scrape.
@@ -69,3 +67,102 @@ Source               (string) - Filter the tweets for specific source client. (e
 Members_list         (string) - Filter the tweets sent by users in a given list.
 Filter_retweets      (bool)   - Exclude retweets from the results.
 ```
+
+# Which are the parameters to set in which scraping function?
+
+## `.Search`
+
+The accepted arguments are:
+- Username
+- User_id
+- Search
+- Geo
+- Location
+- Near
+- Lang
+- Timedelta
+- Year
+- Since
+- Until
+- Email
+- Phone
+- Verified
+- Custom
+- Show_hashtags
+- Limit
+- Count
+- Stats
+- To
+- All
+- Images
+- Videos
+- Media
+- Lowercase
+- Popular_tweets
+- Native_retweets
+- Min_likes
+- Min_retweets
+- Min_replies
+- Links
+- Source
+- Members_list
+- Filter_retweets
+- Resume
+
+## `.Following` and `.Followers`
+- Username
+- User_id
+- User_full
+- Custom (only if used User_full)
+- Resume
+
+## `.Profile`
+- Username
+- User_id
+- Retweets
+- Profile_full
+- Custom
+
+## `.Favorites`
+- Username
+- User_id
+- Custom
+
+## What about the other parameters?
+
+Other parameters are used for networking options:
+- Proxy_host
+- Proxy_port
+- Proxy_type
+- Tor_control_port
+- Tor_control_password
+- Retries_count
+
+Formatting the output:
+- Format
+- Hide_output
+
+Customizing the output (CSV, JSON and plain only):
+- Custom
+
+Specifying the output file (CSV, JSON and plain only):
+- Output
+
+Specifying Elasticsearch attributes:
+- Elasticsearch
+- Index_tweets
+- Index_follow
+- Index_users
+- Skip_certs
+
+Specifying Pandas attributes:
+- Pandas_clean
+- Pandas_au
+- Pandas_type
+- Store_pandas
+
+Specifying SQLite database filename:
+- Database
+
+Debugging:
+- Debug
