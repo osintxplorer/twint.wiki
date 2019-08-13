@@ -175,5 +175,6 @@ Specifying SQLite database filename:
 Storing data in lists:
 - Store_object
 - Store_object_tweets_list
+
 Debugging:
 - Debug
