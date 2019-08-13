@@ -89,6 +89,7 @@ The accepted arguments are:
 - Verified
 - Custom
 - Show_hashtags
+- Show_cashtags
 - Limit
 - Count
 - Stats
@@ -108,6 +109,7 @@ The accepted arguments are:
 - Members_list
 - Filter_retweets
 - Resume
+- Limit
 
 ## `.Following` and `.Followers`
 - Username
@@ -115,6 +117,7 @@ The accepted arguments are:
 - User_full
 - Custom (only if used User_full)
 - Resume
+- Limit
 
 ## `.Profile`
 - Username
@@ -122,8 +125,10 @@ The accepted arguments are:
 - Retweets
 - Profile_full
 - Custom
+- Limit
 
 ## `.Favorites`
+- Limit
 - Username
 - User_id
 - Custom
@@ -142,6 +147,7 @@ Formatting the output:
 - Format
 - Hide_output
 - Lowercase
+- Stats
 
 Customizing the output (CSV, JSON and plain only):
 - Custom
@@ -155,6 +161,7 @@ Specifying Elasticsearch attributes:
 - Index_follow
 - Index_users
 - Skip_certs
+- Essid
 
 Specifying Pandas attributes:
 - Pandas_clean
@@ -165,5 +172,8 @@ Specifying Pandas attributes:
 Specifying SQLite database filename:
 - Database
 
+Storing data in lists:
+- Store_object
+- Store_object_tweets_list
 Debugging:
 - Debug
