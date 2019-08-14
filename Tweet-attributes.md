@@ -32,6 +32,7 @@ These attributes can be used when formatting the output (`config.Format`) and cu
 - {near}
 - {geo}
 - {source}
+- {retweet_date}
 ```
 
 # Formatting and customizing
