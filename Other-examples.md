@@ -32,7 +32,7 @@ c.Source = "Twitter Web Client"
 twint.run.Search(c)
 ```
 
-## 3 - Return tweets containg a specific keyword and that have at least 5 liks
+## 3 - Return tweets containing a specific keyword and that have at least 5 likes
 
 ### CLI
 `twint -s keyword --min-likes 5`
@@ -48,7 +48,7 @@ c.Min_likes = 5
 twint.run.Search(c)
 ```
 
-## 4 - Return tweets containg a specific keyword, that have at least 5 likes and that are part of a given users list
+## 4 - Return tweets containing a specific keyword, that have at least 5 likes and that are part of a given users list
 
 ### CLI
 `twint -s keyword --min-likes 5 --members-list "ph055a/osint"`
