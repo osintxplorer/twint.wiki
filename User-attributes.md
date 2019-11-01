@@ -50,7 +50,7 @@ import twint
 
 c = twint.Config()
 c.Username = "username"
-c.Custom["users"] = ["id", "username"]
+c.Custom["user"] = ["id", "username"]
 c.Output = "username.csv"
 c.Store_csv = True
 
