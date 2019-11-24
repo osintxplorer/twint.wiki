@@ -64,3 +64,27 @@ c.Members_list = "ph055a/osint"
 
 twint.run.Search(c)
 ```
+
+## 5 - Translate tweets (experimental)
+
+In this example we get 100 tweets written in English and translate them in Italian
+
+### CLI
+
+`twint -u noneprivacy --csv --output none.csv --lang en --translate --translate-dest it --limit 100`
+
+### Module
+
+```python
+import twint
+
+c = twint.Config()
+c.Username = "noneprivacy"
+c.Limit = 100
+c.Store_csv = True
+c.Output = "none.csv"
+c.Lang = "en"
+c.Translate = True
+c.TranslateDest = "it"
+twint.run.Search(c)
+```
