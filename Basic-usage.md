@@ -9,7 +9,6 @@ Command|Usage
 `-l`, `--lang`|Search for Tweets in a specific language (See [language codes](https://github.com/haccer/twint/wiki/Langauge-codes)).
 `-o`, `--output`|Save output to a file.
 `-es`, `--elasticsearch`|Index to Elasticsearch.
-`-t`, `--timedelta`|Time interval for every request.
 `--year`|Filter Tweets before specified year.
 `--since`|Filter Tweets sent since date (Example: 2017-12-27).
 `--until`|Filter Tweets sent until date (Example: 2017-12-27).
