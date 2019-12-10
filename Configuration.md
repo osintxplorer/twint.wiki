@@ -12,7 +12,6 @@ Near                 (string) - Near a certain City (Example: london)
 Lang                 (string) - Compatible language codes: https://github.com/twintproject/twint/wiki/Langauge-codes
 Output               (string) - Name of the output file.
 Elasticsearch        (string) - Elasticsearch instance
-Timedelta            (int)    - Time interval for every request (days)
 Year                 (string) - Filter Tweets before the specified year.
 Since                (string) - Filter Tweets sent since date, works only with twint.run.Search (Example: 2017-12-27).
 Until                (string) - Filter Tweets sent until date, works only with twint.run.Search (Example: 2017-12-27).
