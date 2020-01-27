@@ -21,6 +21,7 @@ These attributes can be used to format the output (`config.Format`) and to custo
 - {private}
 - {verified}
 - {avatar}
+- {background_image}
 ```
 
 # Formatting and Customizing
