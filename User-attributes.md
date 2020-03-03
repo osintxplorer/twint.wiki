@@ -26,7 +26,7 @@ These attributes can be used to format the output (`config.Format`) and to custo
 
 # Formatting and Customizing
 
-`user` objects are returned while scraping for users, so when one of these functions is used:
+`user` objects are scraped when one of these functions is used:
 - `twint.run.Lookup`
 - `twint.run.Followers`
 - `twint.run.Following`
