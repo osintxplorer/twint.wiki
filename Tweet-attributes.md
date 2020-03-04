@@ -8,8 +8,8 @@ These attributes can be used when formatting the output (`config.Format`) and cu
 - {id}
 - {conversation_id}
 - {created_at}
-- {date}
-- {time}
+- {datestamp}
+- {timestamp}
 - {timezone}
 - {user_id}
 - {username}
