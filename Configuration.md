@@ -41,7 +41,7 @@ Index_tweets         (string) - Custom Elasticsearch Index name for Tweets (defa
 Index_follow         (string) - Custom Elasticsearch Index name for Follows (default: twintgraph).
 Index_users          (string) - Custom Elasticsearch Index name for Users (default: twintuser).
 Retries_count        (int)    - Number of retries of requests (default: 10).
-Resume               (string) - Resume from the latest scraped tweet ID, specify the filename that contains the ID.
+Resume               (string) - Resume from the latest scroll ID, specify the filename that contains the ID. ([#677](https://github.com/twintproject/twint/issues/677))
 Images               (bool)   - Display only Tweets with images.
 Videos               (bool)   - Display only Tweets with videos.
 Media                (bool)   - Display Tweets with only images or videos.
