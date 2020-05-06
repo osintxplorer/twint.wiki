@@ -67,4 +67,16 @@ twint.run.Followers(c)
 users = twint.output.users_list
 ```
 
+```python
+import twint
+
+c = twint.Config()
+c.Username = "twitter"
+c.Store_object = True
+
+twint.run.Lookup(c)
+
+user = twint.output.users_list[0]
+print(user.join_date)
+```
 Here `users` is a list of `twint.user.user` class elements.
