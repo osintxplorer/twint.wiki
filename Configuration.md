@@ -9,7 +9,7 @@ Search               (string) - Search terms
 Geo                  (string) - Geo coordinates (lat,lon,km/mi.)
 Location             (bool)   - Set to True to attempt to grab a Twitter user's location (slow).
 Near                 (string) - Near a certain City (Example: london)
-Lang                 (string) - Compatible language codes: https://github.com/twintproject/twint/wiki/Langauge-codes
+Lang                 (string) - Compatible language codes: https://github.com/osintxplorer/twint/wiki/Langauge-codes
 Output               (string) - Name of the output file.
 Elasticsearch        (string) - Elasticsearch instance
 Year                 (string) - Filter Tweets before the specified year.
@@ -72,110 +72,123 @@ Filter_retweets      (bool)   - Exclude retweets from the results.
 ## `.Search`
 
 The accepted arguments are:
-- Username
-- User_id
-- Search
-- Geo
-- Location
-- Near
-- Lang
-- Timedelta
-- Year
-- Since
-- Until
-- Email
-- Phone
-- Verified
-- Custom
-- Show_hashtags
-- Show_cashtags
-- Limit
-- Count
-- Stats
-- To
-- All
-- Images
-- Videos
-- Media
-- Lowercase
-- Popular_tweets
-- Native_retweets
-- Min_likes
-- Min_retweets
-- Min_replies
-- Links
-- Source
-- Members_list
-- Filter_retweets
-- Resume
-- Limit
+
+-   Username
+-   User_id
+-   Search
+-   Geo
+-   Location
+-   Near
+-   Lang
+-   Timedelta
+-   Year
+-   Since
+-   Until
+-   Email
+-   Phone
+-   Verified
+-   Custom
+-   Show_hashtags
+-   Show_cashtags
+-   Limit
+-   Count
+-   Stats
+-   To
+-   All
+-   Images
+-   Videos
+-   Media
+-   Lowercase
+-   Popular_tweets
+-   Native_retweets
+-   Min_likes
+-   Min_retweets
+-   Min_replies
+-   Links
+-   Source
+-   Members_list
+-   Filter_retweets
+-   Resume
+-   Limit
 
 ## `.Following` and `.Followers`
-- Username
-- User_id
-- User_full
-- Custom (only if used User_full)
-- Resume
-- Limit
+
+-   Username
+-   User_id
+-   User_full
+-   Custom (only if used User_full)
+-   Resume
+-   Limit
 
 ## `.Profile`
-- Username
-- User_id
-- Retweets
-- Profile_full
-- Custom
-- Limit
+
+-   Username
+-   User_id
+-   Retweets
+-   Profile_full
+-   Custom
+-   Limit
 
 ## `.Favorites`
-- Limit
-- Username
-- User_id
-- Custom
+
+-   Limit
+-   Username
+-   User_id
+-   Custom
 
 ## What about the other parameters?
 
 Other parameters are used for networking options:
-- Proxy_host
-- Proxy_port
-- Proxy_type
-- Tor_control_port
-- Tor_control_password
-- Retries_count
+
+-   Proxy_host
+-   Proxy_port
+-   Proxy_type
+-   Tor_control_port
+-   Tor_control_password
+-   Retries_count
 
 Formatting the output:
-- Format
-- Hide_output
-- Lowercase
-- Stats
+
+-   Format
+-   Hide_output
+-   Lowercase
+-   Stats
 
 Customizing the output (CSV, JSON and plain only):
-- Custom
+
+-   Custom
 
 Specifying the output file (CSV, JSON and plain only):
-- Output
+
+-   Output
 
 Specifying Elasticsearch attributes:
-- Elasticsearch
-- Index_tweets
-- Index_follow
-- Index_users
-- Skip_certs
-- Essid
+
+-   Elasticsearch
+-   Index_tweets
+-   Index_follow
+-   Index_users
+-   Skip_certs
+-   Essid
 
 Specifying Pandas attributes:
-- Pandas_clean
-- Pandas_au
-- Pandas_type
-- Store_pandas
+
+-   Pandas_clean
+-   Pandas_au
+-   Pandas_type
+-   Store_pandas
 
 Specifying SQLite database filename:
-- Database
+
+-   Database
 
 Storing data in lists:
-- Store_object
-- Store_object_tweets_list
+
+-   Store_object
+-   Store_object_tweets_list
 
 Debugging:
-- Debug
 
-Details about `config.Resume` can be found here [#677](https://github.com/twintproject/twint/issues/677)
+-   Debug
+
+Details about `config.Resume` can be found here [#677](https://github.com/osintxplorer/twint/issues/677)
